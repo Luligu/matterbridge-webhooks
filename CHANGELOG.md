@@ -35,19 +35,25 @@ If you like this project and find it useful, please consider giving it a star on
 
 ### Changed
 
-- [package]: Bump `oxfmt` to v.0.82.0.
-- [package]: Bump `oxlint` to v.1.97.0.
+- [package]: Bump `oxfmt` to v.0.84.0.
+- [package]: Bump `oxlint` to v.1.99.0.
 - [agents]: Update `.agents/README.md` to v.1.0.8.
-- [vscode]: Update `.vscode/settings.json` to v.1.0.22.
+- [vscode]: Update `.vscode/settings.json` to v.1.0.23.
 - [agents]: Update `AGENTS.md` to v.1.0.16.
 - [config]: Update `SHARED-AGENTS.md` to v.1.0.2.
 - [scripts]: Update `scripts/downloads.mjs` to v.2.3.0.
 - [agents]: Add `.agents/skills/chip-tool/SKILL.md`, `.claude/skills/chip-tool/SKILL.md` and `.github/skills/chip-tool/SKILL.md` v.1.0.0.
 - [agents]: Add `.agents/skills/chip-tool/scripts/preflight.mjs`.
 - [workflows]: Add `.github/workflows/badges.yml`.
-- [scripts]: Add `scripts/badges.mjs` v.1.0.1.
+- [scripts]: Update `scripts/badges.mjs` to v.1.0.2.
 - [package]: Bump `@types/node` to v.26.6.12.
 - [agents]: Update `.agents/rules/chip-tests.instructions.md`, `.claude/rules/chip-tests/chip-tests.instructions.md` and `.github/instructions/chip-tests/chip-tests.instructions.md` to v.1.0.2.
+- [package]: Bump `oxlint-tsgolint` to v.7.1.2000.
+- [package]: Bump `typescript` to v.7.1.2.
+- [agents]: Update `.agents/rules/testing.instructions.md`, `.claude/rules/testing/testing.instructions.md` and `.github/instructions/testing/testing.instructions.md` to v.1.0.9.
+- [agents]: Update `.claude/settings.json` to v.1.0.13.
+- [codex]: Update `.codex/config.toml` to v.1.0.10.
+- [styleguide]: Update `STYLEGUIDE.md` to v.1.2.0.
 
 <a href="https://www.buymeacoffee.com/luligugithub"><img src="https://matterbridge.io/assets/bmc-button.svg" alt="Buy me a coffee" width="80"></a>
 
